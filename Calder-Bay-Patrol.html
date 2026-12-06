@@ -1,8 +1,4 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Calder Bay Patrol</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -136,8 +132,6 @@ body.bigtext .chip.opt{font-size:18px}
 @media (prefers-reduced-motion:reduce){.score{transition:none}.logo,.gate span{animation:none}}
 </style>
 
-</head>
-<body>
 <div class="wrap">
   <div class="top">
     <svg width="38" height="38" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc8a"/><stop offset="1" stop-color="#b8862a"/></linearGradient></defs><polygon fill="url(#bg1)" points="50,4 61,28 88,24 72,46 90,68 63,68 50,94 37,68 10,68 28,46 12,24 39,28"/><circle cx="50" cy="50" r="20" fill="#14213a" stroke="#f6dc8a" stroke-width="3"/><text x="50" y="56" font-size="15" text-anchor="middle" fill="#f6dc8a" font-family="Saira Stencil One, Impact, sans-serif">CB</text></svg>
@@ -1608,7 +1602,7 @@ function setMute(m){AU.muted=m;if(AU.ac)AU.m.gain.setTargetAtTime(m?0:1,AU.ac.cu
 /* Hugo the spaniel, same sprite as the other Hugo Games, in a police cap */
 const HDOG_BODY=["................bbbb....","...............bbbbbb...","..............ddbbkbbb..","..............dddbbbwww.","..............dddbbwwwwk","..............dddbwwwww.","...bbbbbbbbbbbdddwww....","..bbbbwwbbbbbbdddww.....","..bbbwwwwbbbbbbddww.....","..bbbbwwbbbbbbbbbww.....","..bbbbbbbbbbbbbbbbw.....","...bbbbbbbbbbbbbbb......"];
 const HDOG_TAIL=[["b...","wb..",".wb."],[".b..","bw..","wb.."]];
-const HDOG_LEGS=[["...bb...bb....bb...bb...","...bb...bb....bb...bb...","...ww...bb....ww...bb...","...www..bbb...www..bbb.."],["....bb.bb......bb.bb....","....bb.bb......bb.bb....","....ww.bb......ww.bb....","....wwwbbb.....wwwbbb..."],["...bb...bb....bb...bb...","...bb...bb....bb...bb...","...ww...bb....ww...bb...","...www..bbb...www..bbb.."],["..bb.....bb..bb.....bb..","..bb.....bb..bb.....bb..","..ww.....bb..ww.....bb..","..www....bbb.www....bbb."]];
+const HDOG_LEGS=[["...bb...bb..bb..bb......","...bb...bb..bb..bb......","...ww...bb..ww..bb......","...www..bbb.www.bbb....."],["....bb.bb...bb.bb.......","....bb.bb...bb.bb.......","....ww.bb...ww.bb.......","....wwwbbb..wwwbbb......"],["...bb...bb..bb..bb......","...bb...bb..bb..bb......","...ww...bb..ww..bb......","...www..bbb.www.bbb....."],["..bb.....bb.bb..bb......","..bb.....bb.bb..bb......","..ww.....bb.ww..bb......","..www....bbbwww.bbb....."]];
 const HDOG_CAP=["................nnnnnn......","..............nnnnnnnnnn....","..............nnnnggnnnn....","..............wkwkwkwkwk....","..............kkkkkkkkkkkkk."];
 const HCOL={b:'#8a4b22',d:'#5b2e12',w:'#f4efe4',k:'#111111',n:'#1a2236',g:'#e2bc4d'};
 function drawHugo(c,x,y,px,frame,wag){const put=(rows,oy)=>rows.forEach((r,j)=>{for(let i=0;i<r.length;i++){const col=HCOL[r[i]];if(col){c.fillStyle=col;c.fillRect(Math.round(x+i*px),Math.round(y+(oy+j)*px),Math.ceil(px),Math.ceil(px))}}});put(HDOG_TAIL[wag],8);put(HDOG_BODY,4);put(HDOG_LEGS[frame],16);put(HDOG_CAP,0)}
@@ -1650,5 +1644,4 @@ if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.ho
 if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(boot);else boot((window.claude&&window.claude.hot&&window.claude.hot.data)||{});
 </script>
 
-</body>
-</html>
+</body></html>

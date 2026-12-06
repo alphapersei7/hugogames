@@ -220,7 +220,7 @@ const GAMES=[
 /* ================= Hugo, the same sprite as every Hugo game ================= */
 const BODY=["................bbbb....","...............bbbbbb...","..............ddbbkbbb..","..............dddbbbwww.","..............dddbbwwwwk","..............dddbwwwww.","...bbbbbbbbbbbdddwww....","..bbbbwwbbbbbbdddww.....","..bbbwwwwbbbbbbddww.....","..bbbbwwbbbbbbbbbww.....","..bbbbbbbbbbbbbbbbw.....","...bbbbbbbbbbbbbbb......"];
 const TAIL=[["b...","wb..",".wb."],[".b..","bw..","wb.."]];
-const LEGS=[["...bb...bb....bb...bb...","...bb...bb....bb...bb...","...ww...bb....ww...bb...","...www..bbb...www..bbb.."],["....bb.bb......bb.bb....","....bb.bb......bb.bb....","....ww.bb......ww.bb....","....wwwbbb.....wwwbbb..."],["...bb...bb....bb...bb...","...bb...bb....bb...bb...","...ww...bb....ww...bb...","...www..bbb...www..bbb.."],["..bb.....bb..bb.....bb..","..bb.....bb..bb.....bb..","..ww.....bb..ww.....bb..","..www....bbb.www....bbb."]];
+const LEGS=[["...bb...bb..bb..bb......","...bb...bb..bb..bb......","...ww...bb..ww..bb......","...www..bbb.www.bbb....."],["....bb.bb...bb.bb.......","....bb.bb...bb.bb.......","....ww.bb...ww.bb.......","....wwwbbb..wwwbbb......"],["...bb...bb..bb..bb......","...bb...bb..bb..bb......","...ww...bb..ww..bb......","...www..bbb.www.bbb....."],["..bb.....bb.bb..bb......","..bb.....bb.bb..bb......","..ww.....bb.ww..bb......","..www....bbbwww.bbb....."]];
 /* his hats, one per game */
 const HATS={
   aviator:["................LLLLLL......","..............LllllllllL....","..............llllllllll....","..............rooorooorl....","..............LrrrLrrrLL...."],
@@ -235,7 +235,7 @@ const COL={b:'#8a4b22',d:'#5b2e12',w:'#f4efe4',k:'#111111',l:'#6b4423',L:'#3e261
 function drawHugo(c,x,y,px,o){o=o||{};const frame=o.frame||0,wag=o.wag||0,hat=o.hat?HATS[o.hat]:null,flip=o.flip;
   const put=(rows,oy)=>rows.forEach((r,j)=>{for(let i=0;i<r.length;i++){const col=COL[r[i]];if(!col)continue;c.fillStyle=col;const cx=flip?27-i:i;c.fillRect(Math.round(x+cx*px),Math.round(y+(oy+j)*px),Math.ceil(px),Math.ceil(px));}});
   put(TAIL[wag],8);put(BODY,4);put(LEGS[frame],16);if(hat){if(hat[0]===null)put([hat[1]],5);else put(hat,0);}
-  if(o.gloves){put(['.............GGGG.GGGG...','.............GHGG.GHGG...','.............GGGG.GGGG...'],17);}}
+  if(o.gloves){put(['...........GGG..GGG.....','...........GHG..GHG.....','...........GGG..GGG.....'],17);}}
 function hugoSVG(hat){let s='';const add=(rows,oy)=>rows.forEach((r,j)=>{for(let i=0;i<r.length;i++){const col=COL[r[i]];if(col)s+='<rect x="'+i+'" y="'+(oy+j)+'" width="1" height="1" fill="'+col+'"/>';}});
   add(TAIL[0],8);add(BODY,4);add(LEGS[0],16);if(hat)add(HATS[hat],0);return'<svg viewBox="0 0 28 20" shape-rendering="crispEdges" aria-hidden="true">'+s+'</svg>';}
 
